@@ -1,0 +1,5 @@
+# Alcance de revisión
+
+Incluye navegación ES/EN, gestión de catálogo, pedidos en espera, clientes y fidelidad de muestra, inventario de producto e ingredientes, compras, turnos, caja, ventas y devoluciones simuladas, reportes y respaldos locales. Preparación, pantalla de cliente y quiosco son pantallas de demo; el quiosco envía un pedido en espera. Hay exportaciones CSV y PDF locales. Se conserva el carrito sin conexión y la confirmación simulada se bloquea si la comprobación del recurso estático falla. Los perfiles no son seguridad. La impresión utiliza el diálogo del navegador y no conecta hardware.
+
+Las pruebas ejecutables de dominio, shell offline y navegador están en `tests/`. Capturas propias en `evidence/`. Los resultados exactos y limitaciones de la ejecución local se registran en `../QA.md`. Quedan pendientes revisión editorial, lector de pantalla, instalación en teléfono y pruebas de impresión y dispositivos físicos. No se afirma preparación productiva ni integración de backend.

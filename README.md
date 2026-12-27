@@ -104,6 +104,6 @@ docs/                Arquitectura, hoja de ruta, ADR, especificación, QA, dise�
 
 ## Licencia y créditos
 
-El código no tiene licencia de reutilización por ahora; se publica para su revisión. Las fotografías de los productos de ejemplo, las tipografías (DM Sans, IBM Plex Mono), los iconos y la fuente de los PDF conservan sus licencias; el detalle está en [docs/licenses.md](docs/licenses.md) y [docs/PHOTO-CREDITS.md](docs/PHOTO-CREDITS.md).
+El código y los textos propios se publican bajo licencia MIT (véase [LICENSE](LICENSE)). Las fotografías de los productos de ejemplo, las tipografías (DM Sans, IBM Plex Mono), los iconos y la fuente de los PDF conservan sus licencias; el detalle está en [docs/licenses.md](docs/licenses.md) y [docs/PHOTO-CREDITS.md](docs/PHOTO-CREDITS.md).
 
 Autoría: Oliver Ascencio · [oliverascencio.com](https://oliverascencio.com)
